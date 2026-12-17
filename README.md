@@ -1,48 +1,36 @@
-# Cultural Database tooling
-This repo contains tools for migrating data from csv files to sqlite and
-scripts for running data analysis.
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Setup
-You will need to install [pyenv](https://github.com/pyenv/pyenv?tab=readme-ov-file#installation) or python.
-After installing pyenv. Run the following commands to install the correct python version.
+## Getting Started
+
+First, run the development server:
+
 ```bash
-pyenv install $(cat .python-version)
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-Create a virtual environment
-```bash
-python -m venv .env
-```
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-Activate the virtual environment
-```bash
-source .env/bin/activate
-```
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-Install the dependencies
-```bash
-pip install -r requirements.txt
-```
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Running the scripts
-With the virtual env active run the script:
-### Create database
-Run this command once the first time to create the database
-```bash
-python -m src.create_db
-```
+## Learn More
 
-### Migrate data
-> You will need to copy the csv file to want to migrate in the root directory of this project.
-Run this command to migrate the data from csv to the database engine
-```bash
-python -m src.migrate_data
-```
+To learn more about Next.js, take a look at the following resources:
 
-## Data analysis
-To run the data analysis scripts, run the following command:
-```bash
-marimo edit
-```
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-For more information on how to use this notebook, check the [documentation](https://docs.marimo.io)
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

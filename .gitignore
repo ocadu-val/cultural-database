@@ -1,4 +1,12 @@
 .env
+.env.*
 __pycache__
 *.csv
 *.db
+node_modules
+db.sql
+out.json
+out_2.json 
+pre_parse.json
+*.pem
+*.key
