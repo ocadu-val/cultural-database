@@ -1,0 +1,1 @@
+ALTER TABLE "entity" ALTER COLUMN "slug" SET DATA TYPE char(12);

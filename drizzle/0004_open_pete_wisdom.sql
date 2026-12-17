@@ -1,0 +1,1 @@
+ALTER TABLE "metadata" ALTER COLUMN "usage_limit" SET DATA TYPE text;
